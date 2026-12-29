@@ -5,6 +5,7 @@ Website and demo project of **bene-guard**, a free extension for VS Code, VSCodi
 ![CI](https://github.com/Beneking102/bene-guard-showcase/actions/workflows/ci.yml/badge.svg)
 [![Open VSX](https://img.shields.io/open-vsx/v/beneking102/bene-guard?label=Open%20VSX)](https://open-vsx.org/extension/beneking102/bene-guard)
 
+- **Website:** [bene-guard.benedikt-pkr.info](https://bene-guard.benedikt-pkr.info)
 - **Install the extension:** [Open VSX](https://open-vsx.org/extension/beneking102/bene-guard)
 - **Try it:** open the folder [`demo-project`](demo-project) in your editor. It is insecure on purpose.
 - **Report a problem with the extension:** [Issues](https://github.com/Beneking102/bene-guard-showcase/issues)
