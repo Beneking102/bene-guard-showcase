@@ -1,1 +1,13 @@
-.vercel
+node_modules/
+dist/
+.ssr/
+
+# Local settings
+.env*
+.vercel/
+.wrangler/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

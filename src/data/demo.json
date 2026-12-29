@@ -1,0 +1,474 @@
+{
+ "version": "2.1.0",
+ "date": "29 December 2026",
+ "grade": "F",
+ "total": 127,
+ "files": [
+  {
+   "name": "package.json",
+   "code": "{\n  \"name\": \"demo-vulnerable-app\",\n  \"version\": \"1.0.0\",\n  \"private\": true,\n  \"description\": \"Outdated on purpose, to show what bene-guard finds\",\n  \"scripts\": {\n    \"start\": \"node app.js\"\n  },\n  \"dependencies\": {\n    \"express\": \"4.17.1\",\n    \"lodash\": \"4.17.11\",\n    \"axios\": \"0.18.0\",\n    \"minimist\": \"1.2.0\",\n    \"node-fetch\": \"2.6.1\",\n    \"ws\": \"7.4.4\"\n  }\n}",
+   "lines": [
+    {
+     "line": 9,
+     "counts": {
+      "medium": 2
+     },
+     "items": [
+      {
+       "severity": "medium",
+       "id": "CVE-2024-29041",
+       "url": "https://osv.dev/vulnerability/GHSA-rv95-896h-c2vc",
+       "text": "Express.js Open Redirect in malformed URLs (CVSS 6.1). Fixed in 4.19.2."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2024-43796",
+       "url": "https://osv.dev/vulnerability/GHSA-qw6h-vgh9-j6wx",
+       "text": "express vulnerable to XSS via response.redirect() (CVSS 5.0). Fixed in 4.20.0."
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "counts": {
+      "critical": 1,
+      "high": 3,
+      "medium": 2
+     },
+     "items": [
+      {
+       "severity": "critical",
+       "id": "CVE-2019-10744",
+       "url": "https://osv.dev/vulnerability/GHSA-jf85-cpcp-j695",
+       "text": "Prototype Pollution in lodash (CVSS 9.1). Fixed in 4.17.12."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2026-4800",
+       "url": "https://osv.dev/vulnerability/GHSA-r5fr-rjxr-66jc",
+       "text": "lodash vulnerable to Code Injection via _.template imports key names (CVSS 8.1). Fixed in 4.18.0."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2020-8203",
+       "url": "https://osv.dev/vulnerability/GHSA-p6mc-m468-83gw",
+       "text": "Prototype Pollution in lodash (CVSS 7.4). Fixed in 4.17.19."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2021-23337",
+       "url": "https://osv.dev/vulnerability/GHSA-35jh-r3h4-6jhm",
+       "text": "Command Injection in lodash (CVSS 7.2). Fixed in 4.17.21."
+      }
+     ]
+    },
+    {
+     "line": 11,
+     "counts": {
+      "high": 12,
+      "medium": 13,
+      "low": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2026-44492",
+       "url": "https://osv.dev/vulnerability/GHSA-pjwm-pj3p-43mv",
+       "text": "axios's shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718) (CVSS 8.6). Fixed in 0.32.0."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2019-10742",
+       "url": "https://osv.dev/vulnerability/GHSA-42xw-2xvc-qx8m",
+       "text": "Denial of Service in axios (CVSS 7.5). Fixed in 0.18.1."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2026-25639",
+       "url": "https://osv.dev/vulnerability/GHSA-43fc-jf86-j433",
+       "text": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig (CVSS 7.5). Fixed in 0.30.3."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2026-42039",
+       "url": "https://osv.dev/vulnerability/GHSA-62hf-57xw-28j9",
+       "text": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data (CVSS 7.5). Fixed in 0.31.1."
+      }
+     ]
+    },
+    {
+     "line": 12,
+     "counts": {
+      "critical": 1,
+      "medium": 1
+     },
+     "items": [
+      {
+       "severity": "critical",
+       "id": "CVE-2021-44906",
+       "url": "https://osv.dev/vulnerability/GHSA-xvch-5gv4-984h",
+       "text": "Prototype Pollution in minimist (CVSS 9.8). Fixed in 1.2.6."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2020-7598",
+       "url": "https://osv.dev/vulnerability/GHSA-vh95-rmgr-6w4m",
+       "text": "Prototype Pollution in minimist (CVSS 5.6). Fixed in 1.2.3."
+      }
+     ]
+    },
+    {
+     "line": 13,
+     "counts": {
+      "high": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2022-0235",
+       "url": "https://osv.dev/vulnerability/GHSA-r683-j2x4-v87g",
+       "text": "node-fetch forwards secure headers to untrusted sites (CVSS 8.8). Fixed in 2.6.7."
+      }
+     ]
+    },
+    {
+     "line": 14,
+     "counts": {
+      "high": 3,
+      "medium": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2026-140009",
+       "url": "https://osv.dev/vulnerability/GHSA-37g9-w4hg-h9qr",
+       "text": "ws: Memory exhaustion DoS via unbounded automatic pong responses (CVSS 7.5). Fixed in 7.5.14."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2024-37890",
+       "url": "https://osv.dev/vulnerability/GHSA-3h5v-q93c-6h6q",
+       "text": "ws affected by a DoS when handling a request with many HTTP headers (CVSS 7.5). Fixed in 7.5.10."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2026-48779",
+       "url": "https://osv.dev/vulnerability/GHSA-96hv-2xvq-fx4p",
+       "text": "ws: Memory exhaustion DoS from tiny fragments and data chunks (CVSS 7.5). Fixed in 7.5.11."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2021-32640",
+       "url": "https://osv.dev/vulnerability/GHSA-6fc8-4gx4-v693",
+       "text": "ReDoS in Sec-Websocket-Protocol header (CVSS 5.3). Fixed in 7.4.6."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "app.js",
+   "code": "// Demo project for bene-guard. All credentials in here are made up.\nconst express = require('express');\nconst axios = require('axios');\n\nconst app = express();\n\nconst apiKey = 'demoServiceKeyXyz9876543210abcdefgh';\nconst password = 'superSecretDemoPassword123abc';\nconst access_token = 'demoAccessTokenAbcDefGhi1234567890jk';\nconst jwtSecret = 'another-demo-jwt-secret-key-do-not-use';\n\napp.get('/', (req, res) => {\n  res.send('Hello from the demo app!');\n});\n\napp.get('/fetch', async (req, res) => {\n  const answer = await axios.get('https://example.com', { headers: { 'x-key': apiKey } });\n  res.json(answer.data);\n});\n\napp.listen(3000);",
+   "lines": [
+    {
+     "line": 6,
+     "counts": {
+      "medium": 1
+     },
+     "items": [
+      {
+       "severity": "medium",
+       "id": "Generic API Key Assignment",
+       "text": "Generic API Key Assignment in the source code (apiKey = '…). Move it to an environment variable and replace the old one."
+      }
+     ]
+    },
+    {
+     "line": 7,
+     "counts": {
+      "high": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "Hardcoded Password",
+       "text": "Hardcoded Password in the source code (password = '…). Move it to an environment variable and replace the old one."
+      }
+     ]
+    },
+    {
+     "line": 8,
+     "counts": {
+      "high": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "Hardcoded Secret or Token",
+       "text": "Hardcoded Secret or Token in the source code (access_token = '…). Move it to an environment variable and replace the old one."
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "counts": {
+      "high": 1
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "Hardcoded JWT Secret",
+       "text": "Hardcoded JWT Secret in the source code (jwtSecret = '…). Move it to an environment variable and replace the old one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "next.config.js",
+   "code": "/** @type {import('next').NextConfig} */\nmodule.exports = {\n  reactStrictMode: true,\n  async headers() {\n    return [\n      {\n        source: '/(.*)',\n        headers: [\n          { key: 'X-Content-Type-Options', value: 'nosniff' },\n          { key: 'Strict-Transport-Security', value: 'max-age=86400' },\n          { key: 'Access-Control-Allow-Origin', value: '*' },\n        ],\n      },\n    ];\n  },\n};",
+   "lines": [
+    {
+     "line": 0,
+     "counts": {
+      "high": 1,
+      "medium": 1,
+      "low": 2
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "Content-Security-Policy",
+       "text": "Content-Security-Policy is missing. Without it nothing limits what injected scripts may load or do"
+      },
+      {
+       "severity": "medium",
+       "id": "X-Frame-Options",
+       "text": "X-Frame-Options is missing. Other sites can show this one in a frame (clickjacking)"
+      },
+      {
+       "severity": "low",
+       "id": "Referrer-Policy",
+       "text": "Referrer-Policy is missing. The browser's own default then decides which addresses other sites get to see"
+      },
+      {
+       "severity": "low",
+       "id": "Permissions-Policy",
+       "text": "Permissions-Policy is missing. Embedded content is not kept away from camera, microphone and location"
+      }
+     ]
+    },
+    {
+     "line": 9,
+     "counts": {
+      "medium": 1
+     },
+     "items": [
+      {
+       "severity": "medium",
+       "id": "Strict-Transport-Security",
+       "text": "Strict-Transport-Security lasts only 86400 seconds, one year (31536000) is recommended"
+      }
+     ]
+    },
+    {
+     "line": 10,
+     "counts": {
+      "medium": 1
+     },
+     "items": [
+      {
+       "severity": "medium",
+       "id": "Access-Control-Allow-Origin",
+       "text": "Access-Control-Allow-Origin is *, so scripts of every site can read the answers. Name the domains that need access"
+      }
+     ]
+    }
+   ],
+   "fixed": {
+    "code": "/** @type {import('next').NextConfig} */\nmodule.exports = {\n  reactStrictMode: true,\n  async headers() {\n    return [\n      {\n        source: '/(.*)',\n        headers: [\n          { key: \"Content-Security-Policy\", value: \"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'\" },\n          { key: \"X-Frame-Options\", value: \"DENY\" },\n          { key: \"Referrer-Policy\", value: \"strict-origin-when-cross-origin\" },\n          { key: \"Permissions-Policy\", value: \"camera=(), microphone=(), geolocation=(), payment=()\" },\n          { key: 'X-Content-Type-Options', value: 'nosniff' },\n          { key: 'Strict-Transport-Security', value: \"max-age=31536000; includeSubDomains\" },\n          { key: 'Access-Control-Allow-Origin', value: '*' },\n        ],\n      },\n    ];\n  },\n};",
+    "lines": [
+     {
+      "line": 14,
+      "counts": {
+       "medium": 1
+      },
+      "items": [
+       {
+        "severity": "medium",
+        "id": "Access-Control-Allow-Origin",
+        "text": "Access-Control-Allow-Origin is *, so scripts of every site can read the answers. Name the domains that need access"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "requirements.txt",
+   "code": "# Outdated on purpose, to show what bene-guard finds\nDjango==2.2.0\nPyYAML==5.1\nrequests==2.18.0\nJinja2==2.10.0\nurllib3==1.24.0",
+   "lines": [
+    {
+     "line": 1,
+     "counts": {
+      "critical": 6,
+      "high": 16,
+      "medium": 21,
+      "low": 6
+     },
+     "items": [
+      {
+       "severity": "critical",
+       "id": "CVE-2022-28346",
+       "url": "https://osv.dev/vulnerability/GHSA-2gwj-7jmv-h26r",
+       "text": "SQL Injection in Django (CVSS 9.8). Fixed in 2.2.28."
+      },
+      {
+       "severity": "critical",
+       "id": "CVE-2019-14234",
+       "url": "https://osv.dev/vulnerability/GHSA-6r97-cj55-9hrq",
+       "text": "SQL Injection in Django (CVSS 9.8). Fixed in 2.2.4."
+      },
+      {
+       "severity": "critical",
+       "id": "CVE-2020-7471",
+       "url": "https://osv.dev/vulnerability/GHSA-hmr4-m2h5-33qx",
+       "text": "SQL injection in Django (CVSS 9.8). Fixed in 2.2.10."
+      },
+      {
+       "severity": "critical",
+       "id": "CVE-2019-19844",
+       "url": "https://osv.dev/vulnerability/GHSA-vfq6-hq5r-27r6",
+       "text": "Django Potential account hijack via password reset form (CVSS 9.8). Fixed in 2.2.9."
+      }
+     ]
+    },
+    {
+     "line": 2,
+     "counts": {
+      "critical": 3
+     },
+     "items": [
+      {
+       "severity": "critical",
+       "id": "CVE-2019-20477",
+       "url": "https://osv.dev/vulnerability/GHSA-3pqx-4fqf-j49f",
+       "text": "Deserialization of Untrusted Data in PyYAML (CVSS 9.8). Fixed in 5.2."
+      },
+      {
+       "severity": "critical",
+       "id": "CVE-2020-1747",
+       "url": "https://osv.dev/vulnerability/GHSA-6757-jp84-gxfx",
+       "text": "Improper Input Validation in PyYAML (CVSS 9.8). Fixed in 5.3.1."
+      },
+      {
+       "severity": "critical",
+       "id": "CVE-2020-14343",
+       "url": "https://osv.dev/vulnerability/GHSA-8q59-q68h-6hv4",
+       "text": "Improper Input Validation in PyYAML (CVSS 9.8). Fixed in 5.4."
+      }
+     ]
+    },
+    {
+     "line": 3,
+     "counts": {
+      "high": 1,
+      "medium": 4
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2018-18074",
+       "url": "https://osv.dev/vulnerability/GHSA-x84v-xcm2-53pg",
+       "text": "Insufficiently Protected Credentials in Requests (CVSS 7.5). Fixed in 2.20.0."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2023-32681",
+       "url": "https://osv.dev/vulnerability/GHSA-j8r2-6x86-q33q",
+       "text": "Unintended leak of Proxy-Authorization header in requests (CVSS 6.1). Fixed in 2.31.0."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2024-35195",
+       "url": "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56",
+       "text": "Requests Session object does not verify requests after making first request with verify=False (CVSS 5.6). Fixed in 2.32.0."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2024-47081",
+       "url": "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7",
+       "text": "Requests vulnerable to .netrc credentials leak via malicious URLs (CVSS 5.3). Fixed in 2.32.4."
+      }
+     ]
+    },
+    {
+     "line": 4,
+     "counts": {
+      "high": 2,
+      "medium": 4
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2019-10906",
+       "url": "https://osv.dev/vulnerability/GHSA-462w-v97r-4m45",
+       "text": "Jinja2 sandbox escape via string formatting (CVSS 8.6). Fixed in 2.10.1."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2024-56326",
+       "url": "https://osv.dev/vulnerability/GHSA-q2x7-8rv6-6q7h",
+       "text": "Jinja has a sandbox breakout through indirect reference to format method (CVSS 7.8). Fixed in 3.1.5."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2024-22195",
+       "url": "https://osv.dev/vulnerability/GHSA-h5c8-rqwp-cp95",
+       "text": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (CVSS 5.4). Fixed in 3.1.3."
+      },
+      {
+       "severity": "medium",
+       "id": "CVE-2024-34064",
+       "url": "https://osv.dev/vulnerability/GHSA-h75v-3vvj-5mfj",
+       "text": "Jinja vulnerable to HTML attribute injection when passing user input as keys to xmlattr filter (CVSS 5.4). Fixed in 3.1.4."
+      }
+     ]
+    },
+    {
+     "line": 5,
+     "counts": {
+      "high": 5,
+      "medium": 8
+     },
+     "items": [
+      {
+       "severity": "high",
+       "id": "CVE-2026-21441",
+       "url": "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99",
+       "text": "Decompression-bomb safeguards bypassed when following HTTP redirects (streaming API) (CVSS 7.5). Fixed in 2.6.3."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2019-11324",
+       "url": "https://osv.dev/vulnerability/GHSA-mh33-7rrq-662w",
+       "text": "Improper Certificate Validation in urllib3 (CVSS 7.5). Fixed in 1.24.2."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2025-66471",
+       "url": "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37",
+       "text": "urllib3 streaming API improperly handles highly compressed data. Fixed in 2.6.0."
+      },
+      {
+       "severity": "high",
+       "id": "CVE-2025-66418",
+       "url": "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53",
+       "text": "urllib3 allows an unbounded number of links in the decompression chain. Fixed in 2.6.0."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

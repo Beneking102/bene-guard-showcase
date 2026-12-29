@@ -1,30 +1,37 @@
-<div align="center">
-
 # bene-guard
 
-**Real-time security scanning for VS Code**
+Website and demo project of **bene-guard**, a free extension for VS Code, VSCodium, Cursor and Windsurf. It marks known vulnerabilities, hardcoded secrets and missing security headers while you write code.
 
-[![Preview](https://img.shields.io/badge/preview-live-3be08a?style=flat-square&labelColor=0e1014)](https://bene-guard-showcase.vercel.app)
-[![Open VSX](https://img.shields.io/badge/Open_VSX-install-4d9ef0?style=flat-square&labelColor=0e1014)](https://open-vsx.org/extension/beneking102/bene-guard)
+![CI](https://github.com/Beneking102/bene-guard-showcase/actions/workflows/ci.yml/badge.svg)
+[![Open VSX](https://img.shields.io/open-vsx/v/beneking102/bene-guard?label=Open%20VSX)](https://open-vsx.org/extension/beneking102/bene-guard)
 
-<br/>
+- **Install the extension:** [Open VSX](https://open-vsx.org/extension/beneking102/bene-guard)
+- **Try it:** open the folder [`demo-project`](demo-project) in your editor. It is insecure on purpose.
+- **Report a problem with the extension:** [Issues](https://github.com/Beneking102/bene-guard-showcase/issues)
 
-**[→ Live Preview](https://bene-guard-showcase.vercel.app)**
+The source code of the extension is not part of this repository.
 
-<br/>
+## The website
 
-</div>
+The editor on the start page shows what the extension really reported for the files in `demo-project`. The findings are stored in `src/data/demo.json`, and a test checks that they still fit the files.
 
----
+Requires Node.js 22.18 or newer.
 
-This repository hosts the preview page for the **bene-guard** VS Code extension.
+```bash
+npm install
+npm run dev
+```
 
-For details on features, installation, and usage — visit the [live preview](https://bene-guard-showcase.vercel.app) or the [Open VSX listing](https://open-vsx.org/extension/beneking102/bene-guard).
+| Command | Purpose |
+|---|---|
+| `npm run build` | Writes the finished website to `dist` |
+| `npm test` | Checks the demo data |
+| `npm run lint`, `npm run type-check` | Code checks |
 
----
+The folder `dist` runs on any static host. `public/_headers` sets the security headers on Cloudflare Pages and Netlify. The website uses no cookies, no analytics and no external servers.
 
-<div align="center">
+## Data
 
-Made by [beneking102](https://github.com/Beneking102) · [benedikt-pkr.info](https://benedikt-pkr.info)
+The vulnerabilities come from [OSV.dev](https://osv.dev) and the [databases it collects](https://osv.dev/#sources), such as the [GitHub Advisory Database](https://github.com/github/advisory-database) (CC BY 4.0). This project is not affiliated with them.
 
-</div>
+© Benedikt Pankratz
